@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freshness Is a Pipeline Property: Testing Temporal Obligations in Nav2 Command Chains</title>
+<meta name="description" content="Sensor-age timeouts are common in navigation systems, but they address only part of the problem of stale commands and observations. Commands may stop arriving, scan timestamps may become invalid, and the simulation clock may jump to a new epoch. We examine how Nav2 command chains">
+<meta name="citation_title" content="Freshness Is a Pipeline Property: Testing Temporal Obligations in Nav2 Command Chains">
+<meta name="citation_author" content="Nezif, Filmon">
+<meta name="citation_publication_date" content="2026/10/28">
+<meta name="citation_conference_title" content="11th International Conference on Information Technology Trends (ITT 2026)">
+<meta name="citation_pdf_url" content="https://filmonnezif.com/papers/nav2-freshness-itt2026.pdf">
+<meta name="citation_abstract_html_url" content="https://filmonnezif.com/papers/nav2-freshness-itt2026.html">
+<meta name="citation_keywords" content="ROS 2, Navigation2, fault injection, timestamp validity, command timeout, finite-trace monitoring">
+<style>
+body{font-family:Lato,Verdana,Helvetica,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;color:#222;line-height:1.55;background:#fff}
+h1{font-size:1.5em;font-weight:normal;margin-bottom:.3em}
+a{color:#1772d0;text-decoration:none} a:hover{color:#f09228}
+.v{color:#555} .links{margin:1em 0}
+</style>
+</head>
+<body>
+<p><a href="/">&larr; Filmon Nezif</a></p>
+<h1>Freshness Is a Pipeline Property: Testing Temporal Obligations in Nav2 Command Chains</h1>
+<p>Filmon Nezif</p>
+<p class="v"><em>11th International Conference on Information Technology Trends (ITT 2026), Dubai, UAE, October 2026</em></p>
+<p class="links"><a href="nav2-freshness-itt2026.pdf">[PDF]</a></p>
+<h2>Abstract</h2>
+<p>Sensor-age timeouts are common in navigation systems, but they address only part of the problem of stale commands and observations. Commands may stop arriving, scan timestamps may become invalid, and the simulation clock may jump to a new epoch. We examine how Nav2 command chains respond to these conditions in a reproducible study of finite execution traces. Eight configurations combine Collision Monitor, the native velocity smoother, a periodic relay, and selected reference checks. We repeat sixteen scenarios, including three availability controls, five times, producing 80 trials and 640 paired endpoint evaluations, and run 60 further availability-control trials to estimate false stops. The monitor derives fault triggers from recorded input events and checks whether each chain emits zero by a fixed deadline, remains stopped, and resumes after recovery. The results distinguish delivery timeouts from timestamp checks and show how latched checks can interfere with recovery after a clock reset. Re-scoring the recorded traces with stop deadlines from 150 to 250 ms leaves every verdict unchanged. In 75 availability-control trials per chain, only the future-stamp check stopped falsely, once. A repeated-command control illustrates a further limitation: an unstamped constant command does not reveal whether the sender recomputed or replayed it. Raw traces, source snapshots, and executable checks support reproduction of the results. The findings apply to the tested Nav2 1.3.13 software configurations; physical stopping performance was not measured.</p>
+<p class="v"><strong>Keywords:</strong> ROS 2, Navigation2, fault injection, timestamp validity, command timeout, finite-trace monitoring</p>
+</body>
+</html>
