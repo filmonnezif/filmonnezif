@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edge AI Model Compression for Real-Time Plant Disease Detection: Toward Deployment in Aquaponics Systems</title>
+<meta name="description" content="Deploying a plant-disease classifier on edge hardware for an aquaponics application requires balancing diagnostic accuracy against strict limits on latency, memory, storage, and power. We investigate this trade-off for MobileNetV2 on a Raspberry Pi 4 using a public six-class okra">
+<meta name="citation_title" content="Edge AI Model Compression for Real-Time Plant Disease Detection: Toward Deployment in Aquaponics Systems">
+<meta name="citation_author" content="Nezif, Filmon">
+<meta name="citation_author" content="Beyene, Eden Yoseph">
+<meta name="citation_author" content="Mekonen, Yordanos">
+<meta name="citation_author" content="Minhas, Wasif">
+<meta name="citation_author" content="Saleh, Mohammed">
+<meta name="citation_author" content="Skaf, Zakwan">
+<meta name="citation_publication_date" content="2026/11/11">
+<meta name="citation_conference_title" content="9th International Conference on Signal Processing and Information Security (ICSPIS 2026)">
+<meta name="citation_pdf_url" content="https://filmonnezif.com/papers/edgeai-icspis2026.pdf">
+<meta name="citation_abstract_html_url" content="https://filmonnezif.com/papers/edgeai-icspis2026.html">
+<meta name="citation_keywords" content="plant disease classification, edge artificial intelligence, model compression, MobileNetV2, Raspberry Pi, integer quantization">
+<style>
+body{font-family:Lato,Verdana,Helvetica,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;color:#222;line-height:1.55;background:#fff}
+h1{font-size:1.5em;font-weight:normal;margin-bottom:.3em}
+a{color:#1772d0;text-decoration:none} a:hover{color:#f09228}
+.v{color:#555} .links{margin:1em 0}
+</style>
+</head>
+<body>
+<p><a href="/">&larr; Filmon Nezif</a></p>
+<h1>Edge AI Model Compression for Real-Time Plant Disease Detection: Toward Deployment in Aquaponics Systems</h1>
+<p>Filmon Nezif, Eden Yoseph Beyene, Yordanos Mekonen, Wasif Minhas, Mohammed Saleh, Zakwan Skaf</p>
+<p class="v"><em>9th International Conference on Signal Processing and Information Security (ICSPIS 2026), Dubai, UAE, November 2026</em></p>
+<p class="links"><a href="edgeai-icspis2026.pdf">[PDF]</a></p>
+<h2>Abstract</h2>
+<p>Deploying a plant-disease classifier on edge hardware for an aquaponics application requires balancing diagnostic accuracy against strict limits on latency, memory, storage, and power. We investigate this trade-off for MobileNetV2 on a Raspberry Pi 4 using a public six-class okra leaf disease dataset. Starting from a fine-tuned 224 × 224 baseline (96.80% test accuracy), we evaluate a systematic compression pipeline combining architectural scaling and post-training INT8 quantization. A 2×2 factorial ablation isolates the individual and joint contributions of input resolution (224 → 128) and channel width multiplier (α = 1.0 → 0.5), revealing near-orthogonal trade-offs where spatial downsampling halves latency (18.5 ms to 9.2 ms) and channel thinning reduces model size by 69.9% (8.90 MB to 2.68 MB) with independent, additive accuracy costs. Subsequent width reduction (α = 0.35) and INT8 quantization yield a final model that retains 94.00% accuracy and 0.9390 macro-F1, while reducing model footprint by 14.5× (612.5 KB), latency by 10.3× (1.8 ms), and peak memory by 10.0× (8.5 MB) at 1.8 W active power. These findings demonstrate the feasibility of real-time, low-power edge disease classification for aquaponics crop monitoring.</p>
+<p class="v"><strong>Keywords:</strong> plant disease classification, edge artificial intelligence, model compression, MobileNetV2, Raspberry Pi, integer quantization</p>
+</body>
+</html>
